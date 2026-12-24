@@ -1,5 +1,6 @@
 .hero {
   background-color: #2e2f42;
+  text-align: center;
 }
 
 .hero-title {
@@ -8,6 +9,7 @@
   line-height: 1.07;
   letter-spacing: 0.02em;
   color: #ffffff;
+  text-align: center;
 }
 
 .hero-button {
