@@ -1,17 +1,26 @@
-#footer {
- background-color: #2e2f42;
-font-family: "Roboto", sans-serif;
-font-weight: 400;
-font-size: 16px;
-color: #f4f4fd;
+.footer {
+  background-color: #2e2f42;
 }
 
-.logo-logo {
+.footer-logo {
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.33333;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #4d5ae5;
   text-decoration: none;
+}
+
+.footer-logo-accent {
+  color: #f4f4fd;
+}
+
+.footer-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #f4f4fd;
 }
