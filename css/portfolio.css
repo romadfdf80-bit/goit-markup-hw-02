@@ -1,85 +1,25 @@
-#our-portfolio {
-  font-family: "Roboto", sans-serif;
+.portfolio-title {
   font-weight: 700;
   font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
   text-align: center;
+  text-transform: capitalize;
   color: #2e2f42;
 }
 
-#Banking-App {
-  font-family: "Roboto", sans-serif;
+.portfolio-name {
   font-weight: 500;
   font-size: 20px;
-  color: #2e2f42;
-}
-#App {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  color: #434455;
-}
-
-#Cashless-Payment {
-  font-family: "Roboto", sans-serif;
-  font-weight: 500;
-  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   color: #2e2f42;
 }
 
-#Marketing-port {
-  font-family: "Roboto", sans-serif;
+.portfolio-category {
   font-weight: 400;
   font-size: 16px;
-  color: #434455;
-}
-
-#Meditation-App {
-  font-family: "Roboto", sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  color: #2e2f42;
-}
-
-#App {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  color: #434455;
-}
-
-#Taxi-Service {
-  font-family: "Roboto", sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  color: #2e2f42;
-}
-#Marketing-port {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  color: #434455;
-}
-#Screen-Illustration {
-  font-family: "Roboto", sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  color: #2e2f42;
-}
-#Design-port {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  color: #434455;
-}
-#Online-Courses {
-  font-family: "Roboto", sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  color: #2e2f42;
-}
-#Marketing-port {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
   color: #434455;
 }
