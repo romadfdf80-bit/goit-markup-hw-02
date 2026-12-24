@@ -1,31 +1,27 @@
-#hero {
+.hero {
   background-color: #2e2f42;
-  padding: 112px 24px 32px;
-  text-align: center;
 }
 
-#hero-white {
-  color: #fff;
-  font-family: "Roboto", sans-serif;
+.hero-title {
   font-weight: 700;
   font-size: 56px;
-  max-width: 496px;
-  margin: 0 auto 80px;
+  line-height: 1.07;
+  letter-spacing: 0.02em;
+  color: #ffffff;
 }
 
-#button-blue {
-  display: block;
-  background-color: #4d5ae5;
-  color: #fff;
+.hero-button {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
   font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  background-color: #4d5ae5;
   cursor: pointer;
-  border: none;
-  padding: 12px 24px;
 }
 
-#button-blue:hover,
-#button-blue:focus {
+.hero-button:hover,
+.hero-button:focus {
   background-color: #404bbf;
 }
