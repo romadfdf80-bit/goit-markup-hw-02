@@ -1,0 +1,74 @@
+/* Team */
+#team {
+  background-color: #e7e9fc;
+}
+
+.ourteam {
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #2e2f42;
+}
+
+.workers {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #2e2f42;
+  list-style-type: none;
+}
+
+.worker-card {
+  background-color: #ffffff;
+}
+
+#Mark-Guerrero,
+#Tom-Ford,
+#Camila-Garcia,
+#Daniel-Wilson {
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #2e2f42;
+}
+
+#Product-Designer,
+#Frontend-Developer,
+#Marketing,
+#Ui-Designer {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  color: #434455;
+}
+
+/* Portfolio */
+#our-portfolio {
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #2e2f42;
+}
+
+#Banking-App,
+#Cashless-Payment,
+#Meditation-App,
+#Taxi-Service,
+#Screen-Illustration,
+#Online-Courses {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #2e2f42;
+}
+
+.port-label {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #434455;
+}

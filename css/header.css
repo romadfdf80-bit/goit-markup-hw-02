@@ -1,0 +1,52 @@
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  text-transform: uppercase;
+  color: #4d5ae5;
+  text-decoration: none;
+}
+
+.logo span {
+  font-weight: 700;
+  font-size: 18px;
+  text-transform: uppercase;
+  color: #2e2f42;
+  text-decoration: none;
+}
+
+.list {
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2e2f42;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+.list:hover,
+.list:focus {
+  color: #404bbf;
+}
+
+.list-mail {
+  color: #434455;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: none;
+  font-style: normal;
+  list-style-type: none;
+}
+
+.list-mail:hover,
+.list-mail:focus {
+  color: #404bbf;
+}
+
+.list-color:active {
+  color: #404bbf;
+}
