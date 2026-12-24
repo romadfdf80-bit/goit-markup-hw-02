@@ -1,9 +1,6 @@
-body {
-  font-family: "Roboto", sans-serif;
-  color: #434455;
-  background-color: #ffffff;
-}
-
-ul {
-  list-style-type: none;
-}
+@import "./header.css";
+@import "./hero.css";
+@import "./features.css";
+@import "./team.css";
+@import "./portfolio.css";
+@import "./footer.css";
